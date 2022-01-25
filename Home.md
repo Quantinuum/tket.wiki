@@ -1,6 +1,6 @@
 Welcome to the TKET wiki!
 
-This wiki is intended to help developers get started quickly with building, testing, and contributing to the TKET codebase.
+This wiki is intended to help developers get started quickly with building, testing, understanding and contributing to the TKET codebase.
 
 * [[Overview|Overview]]
 * [[Building and testing|Building-and-testing]]
